@@ -1,4 +1,4 @@
-<div align="center"><div align="center"><div align="center">
+<div align="center"><div align="center"><div align="center"><div align="center">
 
 
 
@@ -6,7 +6,7 @@
 
 
 
-# 🔐 AccessFlow# 🔐 AccessFlow# 🔐 Sistema de Login y Registro Moderno
+# 🔐 AccessFlow![AccessFlow Banner](https://img.shields.io/badge/AccessFlow-Sistema_de_Autenticación-6366f1?style=for-the-badge&labelColor=0f172a)
 
 
 
@@ -14,7 +14,7 @@
 
 
 
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)### Sistema de autenticación moderno con animaciones 2D/3D y modo oscuro/claro### Página de autenticación con diseño minimalista, animaciones 2D/3D y modo oscuro/claro
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)# 🔐 AccessFlow# 🔐 AccessFlow# 🔐 Sistema de Login y Registro Moderno
 
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
@@ -22,241 +22,500 @@
 
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 
-[![License](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![License](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)**Sistema de autenticación moderno con diseño minimalista y experiencia de usuario excepcional**
 
 
 
-[🚀 Ver Demo](#) • [📖 Documentación](#características) • [⬇️ Descargar](#instalación)[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[🚀 Ver Demo en Vivo](https://gustavor1909.github.io/AccessFlow_V1/) • [📖 Documentación](#características) • [⬇️ Descargar](https://github.com/GustavoR1909/AccessFlow_V1/archive/refs/heads/main.zip)
 
 
 
----[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+---[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)### Sistema de autenticación moderno con animaciones 2D/3D y modo oscuro/claro### Página de autenticación con diseño minimalista, animaciones 2D/3D y modo oscuro/claro
 
 
 
-</div>[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+</div>[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
 
 
-## 📸 Capturas de Pantalla[![Font Awesome](https://img.shields.io/badge/Font_Awesome-339AF0?style=for-the-badge&logo=fontawesome&logoColor=white)](https://fontawesome.com/)
+## 📸 Capturas de Pantalla[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
 
 
-### 🌞 Modo Claro</div>
+### 🌞 Modo Claro[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 
 
 
-<div align="center">[🚀 Demo en Vivo](#) • [📸 Capturas](#-capturas) • [✨ Características](#-características) • [💻 Instalación](#-instalación)
+<div align="center">[![License](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 
   
 
-<img src="./Capturas/Inicio Sesión_Tema Claro.png" alt="Login - Tema Claro" width="800"/>---
+<img src="./Capturas/Inicio Sesión_Tema Claro.png" alt="Login - Tema Claro" width="800"/>
 
 
 
-**Pantalla de Inicio de Sesión** — Diseño limpio y minimalista con validación en tiempo real</div>
+**Pantalla de Inicio de Sesión** — Diseño limpio y minimalista con validación en tiempo real[🚀 Ver Demo](#) • [📖 Documentación](#características) • [⬇️ Descargar](#instalación)[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
 
-
-<br/>## 📸 Capturas
-
-
-
-<table>---
-
-  <tr>
-
-    <td width="50%"><div align="center">
-
-      <img src="./Capturas/Registro_Tema Claro.png" alt="Registro - Tema Claro" width="100%"/>
-
-      <p align="center"><strong>Formulario de Registro</strong><br/>Con indicador de fortaleza de contraseña</p>## 📋 Tabla de Contenidos
-
-    </td>
-
-    <td width="50%">### 🌞 Tema Claro
-
-      <img src="./Capturas/Recuperar Contraseña_Tema Claro.png" alt="Recuperar - Tema Claro" width="100%"/>
-
-      <p align="center"><strong>Modal de Recuperación</strong><br/>Interfaz fluida con animaciones suaves</p>- [📸 Capturas](#-capturas)
-
-    </td>
-
-  </tr><table>- [✨ Características](#-características)
-
-</table>
-
-  <tr>- [🎯 Funcionalidades](#-funcionalidades)
-
-</div>
-
-    <td align="center">- [💻 Tecnologías](#-tecnologías)
-
----
-
-      <img src="./Capturas/Inicio Sesión_Tema Claro.png" alt="Login Claro" width="400"/>- [📦 Instalación](#-instalación)
-
-### 🌙 Modo Oscuro
-
-      <br />- [🎨 Personalización](#-personalización)
-
-<div align="center">
-
-        <sub><b>Pantalla de Inicio de Sesión</b></sub>- [📁 Estructura del Proyecto](#-estructura-del-proyecto)
-
-<img src="./Capturas/Inicio Sesión_Tema Oscuro.png" alt="Login - Tema Oscuro" width="800"/>
-
-    </td>- [🚀 Mejoras Futuras](#-mejoras-futuras)
-
-**Modo Oscuro** — Perfecto para trabajar en ambientes con poca luz, cuida tus ojos
-
-    <td align="center">- [👨‍💻 Autor](#-autor)
 
 <br/>
 
-      <img src="./Capturas/Registro_Tema Claro.png" alt="Registro Claro" width="400"/>- [📄 Licencia](#-licencia)
 
-<table>
 
-  <tr>      <br />
+<table>---[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-    <td width="50%">
-
-      <img src="./Capturas/Registro_Tema Oscuro.png" alt="Registro - Tema Oscuro" width="100%"/>      <sub><b>Pantalla de Registro</b></sub>---
-
-      <p align="center"><strong>Registro en Modo Oscuro</strong><br/>Alto contraste y colores vibrantes</p>
-
-    </td>    </td>
+  <tr>
 
     <td width="50%">
 
-      <img src="./Capturas/Recuperar Contraseña_Tema Oscuro.png" alt="Recuperar - Tema Oscuro" width="100%"/>  </tr>## 📸 Capturas
+      <img src="./Capturas/Registro_Tema Claro.png" alt="Registro - Tema Claro" width="100%"/>
 
-      <p align="center"><strong>Modal Oscuro</strong><br/>Consistencia visual en todo el sistema</p>
+      <p align="center"><strong>Formulario de Registro</strong><br/>Con indicador de fortaleza de contraseña</p></div>[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 
-    </td>  <tr>
+    </td>
+
+    <td width="50%">
+
+      <img src="./Capturas/Recuperar Contraseña_Tema Claro.png" alt="Recuperar - Tema Claro" width="100%"/>
+
+      <p align="center"><strong>Modal de Recuperación</strong><br/>Interfaz fluida con animaciones suaves</p>## 📸 Capturas de Pantalla[![Font Awesome](https://img.shields.io/badge/Font_Awesome-339AF0?style=for-the-badge&logo=fontawesome&logoColor=white)](https://fontawesome.com/)
+
+    </td>
 
   </tr>
 
-</table>    <td align="center" colspan="2"><div align="center">
+</table>
+
+### 🌞 Modo Claro</div>
+
+</div>
 
 
 
-</div>      <img src="./Capturas/Recuperar Contraseña_Tema Claro.png" alt="Recuperar Contraseña Claro" width="400"/>
+---
+
+<div align="center">[🚀 Demo en Vivo](#) • [📸 Capturas](#-capturas) • [✨ Características](#-características) • [💻 Instalación](#-instalación)
+
+### 🌙 Modo Oscuro
+
+  
+
+<div align="center">
+
+  <img src="./Capturas/Inicio Sesión_Tema Claro.png" alt="Login - Tema Claro" width="800"/>---
+
+<img src="./Capturas/Inicio Sesión_Tema Oscuro.png" alt="Login - Tema Oscuro" width="800"/>
 
 
 
----      <br />### 🌞 Tema Claro
+**Modo Oscuro** — Perfecto para trabajar en ambientes con poca luz, cuida tus ojos
+
+**Pantalla de Inicio de Sesión** — Diseño limpio y minimalista con validación en tiempo real</div>
+
+<br/>
 
 
 
-## ✨ Características      <sub><b>Modal Recuperar Contraseña</b></sub>
+<table>
+
+  <tr><br/>## 📸 Capturas
+
+    <td width="50%">
+
+      <img src="./Capturas/Registro_Tema Oscuro.png" alt="Registro - Tema Oscuro" width="100%"/>
+
+      <p align="center"><strong>Registro en Modo Oscuro</strong><br/>Alto contraste y colores vibrantes</p>
+
+    </td><table>---
+
+    <td width="50%">
+
+      <img src="./Capturas/Recuperar Contraseña_Tema Oscuro.png" alt="Recuperar - Tema Oscuro" width="100%"/>  <tr>
+
+      <p align="center"><strong>Modal Oscuro</strong><br/>Consistencia visual en todo el sistema</p>
+
+    </td>    <td width="50%"><div align="center">
+
+  </tr>
+
+</table>      <img src="./Capturas/Registro_Tema Claro.png" alt="Registro - Tema Claro" width="100%"/>
 
 
 
-<table>    </td><table>
+</div>      <p align="center"><strong>Formulario de Registro</strong><br/>Con indicador de fortaleza de contraseña</p>## 📋 Tabla de Contenidos
+
+
+
+---    </td>
+
+
+
+## ✨ Características    <td width="50%">### 🌞 Tema Claro
+
+
+
+<table>      <img src="./Capturas/Recuperar Contraseña_Tema Claro.png" alt="Recuperar - Tema Claro" width="100%"/>
 
 <tr>
 
-<td width="50%">  </tr>  <tr>
+<td width="50%">      <p align="center"><strong>Modal de Recuperación</strong><br/>Interfaz fluida con animaciones suaves</p>- [📸 Capturas](#-capturas)
 
 
 
-### 🎨 Diseño y UI</table>    <td align="center">
+### 🎨 Diseño y UI    </td>
 
 - ✅ Interfaz moderna y minimalista
 
-- ✅ Modo oscuro/claro con persistencia      <img src="./Capturas/Inicio Sesión_Tema Claro.png" alt="Login Claro" width="400"/>
+- ✅ Modo oscuro/claro con persistencia  </tr><table>- [✨ Características](#-características)
 
 - ✅ 100% responsive (móvil, tablet, desktop)
 
-- ✅ Animaciones 2D y 3D fluidas### 🌙 Tema Oscuro      <br />
+- ✅ Animaciones 2D y 3D fluidas</table>
 
 - ✅ Efectos hover y ripple personalizados
 
-- ✅ Tipografía Poppins de Google Fonts      <sub><b>Pantalla de Inicio de Sesión</b></sub>
+- ✅ Tipografía Poppins de Google Fonts  <tr>- [🎯 Funcionalidades](#-funcionalidades)
 
 
 
-</td><table>    </td>
+</td></div>
 
 <td width="50%">
 
-  <tr>    <td align="center">
+    <td align="center">- [💻 Tecnologías](#-tecnologías)
 
 ### 🔒 Funcionalidad
 
-- ✅ Validación de formularios en tiempo real    <td align="center">      <img src="./Capturas/Registro_Tema Claro.png" alt="Registro Claro" width="400"/>
+- ✅ Validación de formularios en tiempo real---
 
 - ✅ Indicador de fortaleza de contraseña
 
-- ✅ Modal de recuperación de contraseña      <img src="./Capturas/Inicio Sesión_Tema Oscuro.png" alt="Login Oscuro" width="400"/>      <br />
+- ✅ Modal de recuperación de contraseña      <img src="./Capturas/Inicio Sesión_Tema Claro.png" alt="Login Claro" width="400"/>- [📦 Instalación](#-instalación)
 
 - ✅ Toggle de visibilidad de contraseña
 
-- ✅ Opción "Recordarme" con localStorage      <br />      <sub><b>Pantalla de Registro</b></sub>
+- ✅ Opción "Recordarme" con localStorage### 🌙 Modo Oscuro
 
 - ✅ Feedback visual instantáneo
 
-      <sub><b>Pantalla de Inicio de Sesión</b></sub>    </td>
+      <br />- [🎨 Personalización](#-personalización)
 
 </td>
 
-</tr>    </td>  </tr>
+</tr><div align="center">
 
 </table>
 
-    <td align="center">  <tr>
+        <sub><b>Pantalla de Inicio de Sesión</b></sub>- [📁 Estructura del Proyecto](#-estructura-del-proyecto)
 
 ### 🎭 Animaciones Incluidas
 
-      <img src="./Capturas/Registro_Tema Oscuro.png" alt="Registro Oscuro" width="400"/>    <td align="center" colspan="2">
+<img src="./Capturas/Inicio Sesión_Tema Oscuro.png" alt="Login - Tema Oscuro" width="800"/>
 
 ```
 
-✨ Flip 3D entre formularios      🎯 Ripple effect en botones      <br />      <img src="./Capturas/Recuperar Contraseña_Tema Claro.png" alt="Recuperar Contraseña Claro" width="400"/>
+✨ Flip 3D entre formularios      🎯 Ripple effect en botones    </td>- [🚀 Mejoras Futuras](#-mejoras-futuras)
 
 💫 Fade in/out suaves             🌊 Hover effects dinámicos
 
-⚡ Loading spinners               🎪 Bounce en notificaciones      <sub><b>Pantalla de Registro</b></sub>      <br />
+⚡ Loading spinners               🎪 Bounce en notificaciones**Modo Oscuro** — Perfecto para trabajar en ambientes con poca luz, cuida tus ojos
 
 ✨ Shimmer effect en botones      📱 Slide animations responsivas
 
-```    </td>      <sub><b>Modal Recuperar Contraseña</b></sub>
+```    <td align="center">- [👨‍💻 Autor](#-autor)
 
 
 
----  </tr>    </td>
+---<br/>
 
 
 
-## 🚀 Inicio Rápido  <tr>  </tr>
+## 🚀 Inicio Rápido      <img src="./Capturas/Registro_Tema Claro.png" alt="Registro Claro" width="400"/>- [📄 Licencia](#-licencia)
 
 
 
-### Instalación    <td align="center" colspan="2"></table>
+### Instalación<table>
 
 
 
-```bash      <img src="./Capturas/Recuperar Contraseña_Tema Oscuro.png" alt="Recuperar Contraseña Oscuro" width="400"/>
+```bash  <tr>      <br />
 
 # Clonar el repositorio
 
-git clone https://github.com/GustavoR1909/AccessFlow_V1.git      <br />### 🌙 Tema Oscuro
+git clone https://github.com/GustavoR1909/AccessFlow_V1.git    <td width="50%">
 
 
 
-# Navegar al directorio      <sub><b>Modal Recuperar Contraseña</b></sub>
+# Navegar al directorio      <img src="./Capturas/Registro_Tema Oscuro.png" alt="Registro - Tema Oscuro" width="100%"/>      <sub><b>Pantalla de Registro</b></sub>---
 
 cd AccessFlow_V1
 
-    </td><table>
+      <p align="center"><strong>Registro en Modo Oscuro</strong><br/>Alto contraste y colores vibrantes</p>
 
 # Abrir en el navegador
 
-start index.html  # Windows  </tr>  <tr>
+start index.html  # Windows    </td>    </td>
 
 open index.html   # macOS
+
+```    <td width="50%">
+
+
+
+### Uso Inmediato      <img src="./Capturas/Recuperar Contraseña_Tema Oscuro.png" alt="Recuperar - Tema Oscuro" width="100%"/>  </tr>## 📸 Capturas
+
+
+
+1. Abre `index.html` en tu navegador favorito      <p align="center"><strong>Modal Oscuro</strong><br/>Consistencia visual en todo el sistema</p>
+
+2. Explora el formulario de login y registro
+
+3. Prueba el toggle de modo oscuro/claro    </td>  <tr>
+
+4. Experimenta con las validaciones en tiempo real
+
+5. Observa las animaciones y transiciones  </tr>
+
+
+
+**No requiere instalación de dependencias** — ¡Todo funciona directamente en el navegador!</table>    <td align="center" colspan="2"><div align="center">
+
+
+
+---
+
+
+
+## 💻 Tecnologías Utilizadas</div>      <img src="./Capturas/Recuperar Contraseña_Tema Claro.png" alt="Recuperar Contraseña Claro" width="400"/>
+
+
+
+<div align="center">
+
+
+
+| Tecnología | Uso | Versión |---      <br />### 🌞 Tema Claro
+
+|:----------:|:---:|:-------:|
+
+| ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | Estructura semántica | 5 |
+
+| ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | Estilos y animaciones | 3 |
+
+| ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | Lógica e interactividad | ES6+ |## ✨ Características      <sub><b>Modal Recuperar Contraseña</b></sub>
+
+| ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white) | Framework CSS | 3.x |
+
+| ![Font Awesome](https://img.shields.io/badge/-Font_Awesome-339AF0?style=flat-square&logo=font-awesome&logoColor=white) | Iconos vectoriales | 6.4.0 |
+
+
+
+</div><table>    </td><table>
+
+
+
+### Características Técnicas<tr>
+
+
+
+- 🎯 **Vanilla JavaScript** — Sin dependencias de librerías<td width="50%">  </tr>  <tr>
+
+- 🎨 **Tailwind CSS** — Utility-first framework con configuración personalizada
+
+- 🔄 **CSS3 Animations** — +10 animaciones keyframes personalizadas
+
+- 📱 **Mobile First** — Diseño responsive desde el inicio
+
+- 💾 **LocalStorage** — Persistencia de preferencias del usuario### 🎨 Diseño y UI</table>    <td align="center">
+
+- ✅ **RegEx Validation** — Validación robusta con expresiones regulares
+
+- ✅ Interfaz moderna y minimalista
+
+---
+
+- ✅ Modo oscuro/claro con persistencia      <img src="./Capturas/Inicio Sesión_Tema Claro.png" alt="Login Claro" width="400"/>
+
+## 📁 Estructura del Proyecto
+
+- ✅ 100% responsive (móvil, tablet, desktop)
+
+```
+
+AccessFlow_V1/- ✅ Animaciones 2D y 3D fluidas### 🌙 Tema Oscuro      <br />
+
+│
+
+├── 📄 index.html                    # Página principal- ✅ Efectos hover y ripple personalizados
+
+├── 📄 README.md                     # Documentación
+
+├── 📄 LICENSE                       # Licencia MIT- ✅ Tipografía Poppins de Google Fonts      <sub><b>Pantalla de Inicio de Sesión</b></sub>
+
+│
+
+├── 📁 assets/
+
+│   ├── 📁 css/
+
+│   │   ├── styles.css               # Estilos base</td><table>    </td>
+
+│   │   └── styles-tailwind.css      # Estilos Tailwind personalizados
+
+│   │<td width="50%">
+
+│   ├── 📁 js/
+
+│   │   └── script.js                # Lógica de la aplicación  <tr>    <td align="center">
+
+│   │
+
+│   └── 📁 images/                   # Recursos gráficos### 🔒 Funcionalidad
+
+│
+
+├── 📁 Capturas/                     # Screenshots del proyecto- ✅ Validación de formularios en tiempo real    <td align="center">      <img src="./Capturas/Registro_Tema Claro.png" alt="Registro Claro" width="400"/>
+
+│   ├── Inicio Sesión_Tema Claro.png
+
+│   ├── Inicio Sesión_Tema Oscuro.png- ✅ Indicador de fortaleza de contraseña
+
+│   ├── Registro_Tema Claro.png
+
+│   ├── Registro_Tema Oscuro.png- ✅ Modal de recuperación de contraseña      <img src="./Capturas/Inicio Sesión_Tema Oscuro.png" alt="Login Oscuro" width="400"/>      <br />
+
+│   ├── Recuperar Contraseña_Tema Claro.png
+
+│   └── Recuperar Contraseña_Tema Oscuro.png- ✅ Toggle de visibilidad de contraseña
+
+│
+
+└── 📁 docs/                         # Documentación adicional- ✅ Opción "Recordarme" con localStorage      <br />      <sub><b>Pantalla de Registro</b></sub>
+
+```
+
+- ✅ Feedback visual instantáneo
+
+---
+
+      <sub><b>Pantalla de Inicio de Sesión</b></sub>    </td>
+
+## 🎯 Casos de Uso
+
+</td>
+
+- 🌐 **Landing pages** con autenticación
+
+- 📱 **Aplicaciones web** que requieren login</tr>    </td>  </tr>
+
+- 🎓 **Proyectos educativos** de frontend
+
+- 💼 **Portfolios** y demostraciones</table>
+
+- 🚀 **Prototipos rápidos** de interfaces
+
+    <td align="center">  <tr>
+
+---
+
+### 🎭 Animaciones Incluidas
+
+## 🤝 Contribuciones
+
+      <img src="./Capturas/Registro_Tema Oscuro.png" alt="Registro Oscuro" width="400"/>    <td align="center" colspan="2">
+
+Las contribuciones son bienvenidas. Para cambios importantes:
+
+```
+
+1. Haz fork del proyecto
+
+2. Crea una rama para tu feature (`git checkout -b feature/NuevaCaracteristica`)✨ Flip 3D entre formularios      🎯 Ripple effect en botones      <br />      <img src="./Capturas/Recuperar Contraseña_Tema Claro.png" alt="Recuperar Contraseña Claro" width="400"/>
+
+3. Commit tus cambios (`git commit -m 'Añade nueva característica'`)
+
+4. Push a la rama (`git push origin feature/NuevaCaracteristica`)💫 Fade in/out suaves             🌊 Hover effects dinámicos
+
+5. Abre un Pull Request
+
+⚡ Loading spinners               🎪 Bounce en notificaciones      <sub><b>Pantalla de Registro</b></sub>      <br />
+
+---
+
+✨ Shimmer effect en botones      📱 Slide animations responsivas
+
+## 👨‍💻 Autor
+
+```    </td>      <sub><b>Modal Recuperar Contraseña</b></sub>
+
+<div align="center">
+
+
+
+**Gustavo Adolfo Alarcón Asencio**
+
+---  </tr>    </td>
+
+Desarrollador Frontend apasionado por crear experiencias web excepcionales
+
+
+
+[![GitHub](https://img.shields.io/badge/GitHub-GustavoR1909-181717?style=for-the-badge&logo=github)](https://github.com/GustavoR1909)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gustavo_Alarcón-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gustavo-adolfo-alarcon-asencio)## 🚀 Inicio Rápido  <tr>  </tr>
+
+
+
+</div>
+
+
+
+---### Instalación    <td align="center" colspan="2"></table>
+
+
+
+## 📄 Licencia
+
+
+
+Este proyecto está bajo la **Licencia MIT** — consulta el archivo [LICENSE](LICENSE) para más detalles.```bash      <img src="./Capturas/Recuperar Contraseña_Tema Oscuro.png" alt="Recuperar Contraseña Oscuro" width="400"/>
+
+
+
+```# Clonar el repositorio
+
+Copyright (c) 2025 Gustavo Adolfo Alarcón Asencio
+
+```git clone https://github.com/GustavoR1909/AccessFlow_V1.git      <br />### 🌙 Tema Oscuro
+
+
+
+---
+
+
+
+<div align="center"># Navegar al directorio      <sub><b>Modal Recuperar Contraseña</b></sub>
+
+
+
+### ⭐ Si este proyecto te fue útil, considera darle una estrellacd AccessFlow_V1
+
+
+
+**Hecho con ❤️ y mucho ☕**    </td><table>
+
+
+
+![Made with Love](https://img.shields.io/badge/Made%20with-❤️-red?style=for-the-badge)# Abrir en el navegador
+
+![HTML](https://img.shields.io/badge/HTML-CSS-blue?style=for-the-badge)
+
+![JavaScript](https://img.shields.io/badge/JavaScript-Tailwind-yellow?style=for-the-badge)start index.html  # Windows  </tr>  <tr>
+
+
+
+</div>open index.html   # macOS
+
 
 ```</table>    <td align="center">
 
