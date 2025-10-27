@@ -1,163 +1,323 @@
-<div align="center">
+<div align="center"><div align="center">
 
-# 🔐 Sistema de Login y Registro Moderno
 
-### Página de autenticación con diseño minimalista, animaciones 2D/3D y modo oscuro/claro
 
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+# 🔐 AccessFlow# 🔐 Sistema de Login y Registro Moderno
+
+
+
+### Sistema de autenticación moderno con animaciones 2D/3D y modo oscuro/claro### Página de autenticación con diseño minimalista, animaciones 2D/3D y modo oscuro/claro
+
+
+
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+
 [![Font Awesome](https://img.shields.io/badge/Font_Awesome-339AF0?style=for-the-badge&logo=fontawesome&logoColor=white)](https://fontawesome.com/)
+
+</div>
 
 [🚀 Demo en Vivo](#) • [📸 Capturas](#-capturas) • [✨ Características](#-características) • [💻 Instalación](#-instalación)
 
+---
+
 </div>
-
----
-
-## 📋 Tabla de Contenidos
-
-- [📸 Capturas](#-capturas)
-- [✨ Características](#-características)
-- [🎯 Funcionalidades](#-funcionalidades)
-- [💻 Tecnologías](#-tecnologías)
-- [📦 Instalación](#-instalación)
-- [🎨 Personalización](#-personalización)
-- [📁 Estructura del Proyecto](#-estructura-del-proyecto)
-- [🚀 Mejoras Futuras](#-mejoras-futuras)
-- [👨‍💻 Autor](#-autor)
-- [📄 Licencia](#-licencia)
-
----
 
 ## 📸 Capturas
 
+---
+
 <div align="center">
+
+## 📋 Tabla de Contenidos
 
 ### 🌞 Tema Claro
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="./Capturas/Inicio Sesión_Tema Claro.png" alt="Login Claro" width="400"/>
+- [📸 Capturas](#-capturas)
+
+<table>- [✨ Características](#-características)
+
+  <tr>- [🎯 Funcionalidades](#-funcionalidades)
+
+    <td align="center">- [💻 Tecnologías](#-tecnologías)
+
+      <img src="./Capturas/Inicio Sesión_Tema Claro.png" alt="Login Claro" width="400"/>- [📦 Instalación](#-instalación)
+
+      <br />- [🎨 Personalización](#-personalización)
+
+      <sub><b>Pantalla de Inicio de Sesión</b></sub>- [📁 Estructura del Proyecto](#-estructura-del-proyecto)
+
+    </td>- [🚀 Mejoras Futuras](#-mejoras-futuras)
+
+    <td align="center">- [👨‍💻 Autor](#-autor)
+
+      <img src="./Capturas/Registro_Tema Claro.png" alt="Registro Claro" width="400"/>- [📄 Licencia](#-licencia)
+
       <br />
-      <sub><b>Pantalla de Inicio de Sesión</b></sub>
+
+      <sub><b>Pantalla de Registro</b></sub>---
+
     </td>
-    <td align="center">
-      <img src="./Capturas/Registro_Tema Claro.png" alt="Registro Claro" width="400"/>
-      <br />
-      <sub><b>Pantalla de Registro</b></sub>
-    </td>
-  </tr>
+
+  </tr>## 📸 Capturas
+
   <tr>
-    <td align="center" colspan="2">
+
+    <td align="center" colspan="2"><div align="center">
+
       <img src="./Capturas/Recuperar Contraseña_Tema Claro.png" alt="Recuperar Contraseña Claro" width="400"/>
-      <br />
+
+      <br />### 🌞 Tema Claro
+
       <sub><b>Modal Recuperar Contraseña</b></sub>
-    </td>
-  </tr>
-</table>
 
-### 🌙 Tema Oscuro
+    </td><table>
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="./Capturas/Inicio Sesión_Tema Oscuro.png" alt="Login Oscuro" width="400"/>
-      <br />
+  </tr>  <tr>
+
+</table>    <td align="center">
+
+      <img src="./Capturas/Inicio Sesión_Tema Claro.png" alt="Login Claro" width="400"/>
+
+### 🌙 Tema Oscuro      <br />
+
       <sub><b>Pantalla de Inicio de Sesión</b></sub>
-    </td>
-    <td align="center">
-      <img src="./Capturas/Registro_Tema Oscuro.png" alt="Registro Oscuro" width="400"/>
-      <br />
-      <sub><b>Pantalla de Registro</b></sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2">
+
+<table>    </td>
+
+  <tr>    <td align="center">
+
+    <td align="center">      <img src="./Capturas/Registro_Tema Claro.png" alt="Registro Claro" width="400"/>
+
+      <img src="./Capturas/Inicio Sesión_Tema Oscuro.png" alt="Login Oscuro" width="400"/>      <br />
+
+      <br />      <sub><b>Pantalla de Registro</b></sub>
+
+      <sub><b>Pantalla de Inicio de Sesión</b></sub>    </td>
+
+    </td>  </tr>
+
+    <td align="center">  <tr>
+
+      <img src="./Capturas/Registro_Tema Oscuro.png" alt="Registro Oscuro" width="400"/>    <td align="center" colspan="2">
+
+      <br />      <img src="./Capturas/Recuperar Contraseña_Tema Claro.png" alt="Recuperar Contraseña Claro" width="400"/>
+
+      <sub><b>Pantalla de Registro</b></sub>      <br />
+
+    </td>      <sub><b>Modal Recuperar Contraseña</b></sub>
+
+  </tr>    </td>
+
+  <tr>  </tr>
+
+    <td align="center" colspan="2"></table>
+
       <img src="./Capturas/Recuperar Contraseña_Tema Oscuro.png" alt="Recuperar Contraseña Oscuro" width="400"/>
-      <br />
+
+      <br />### 🌙 Tema Oscuro
+
       <sub><b>Modal Recuperar Contraseña</b></sub>
+
+    </td><table>
+
+  </tr>  <tr>
+
+</table>    <td align="center">
+
+      <img src="./Capturas/Inicio Sesión_Tema Oscuro.png" alt="Login Oscuro" width="400"/>
+
+</div>      <br />
+
+      <sub><b>Pantalla de Inicio de Sesión</b></sub>
+
+---    </td>
+
+    <td align="center">
+
+## ✨ Características      <img src="./Capturas/Registro_Tema Oscuro.png" alt="Registro Oscuro" width="400"/>
+
+      <br />
+
+- 🎨 **Diseño minimalista** con Tailwind CSS      <sub><b>Pantalla de Registro</b></sub>
+
+- 🌓 **Modo oscuro/claro** con persistencia en localStorage    </td>
+
+- 📱 **Totalmente responsive** (móvil, tablet, desktop)  </tr>
+
+- 🎭 **Animaciones 2D y 3D** fluidas y modernas  <tr>
+
+- ✅ **Validación en tiempo real** de formularios    <td align="center" colspan="2">
+
+- 🔒 **Modal de recuperación** de contraseña      <img src="./Capturas/Recuperar Contraseña_Tema Oscuro.png" alt="Recuperar Contraseña Oscuro" width="400"/>
+
+- 💪 **Indicador de fortaleza** de contraseña      <br />
+
+- 🎯 **Efectos hover y ripple** en botones      <sub><b>Modal Recuperar Contraseña</b></sub>
+
     </td>
-  </tr>
+
+---  </tr>
+
 </table>
+
+## 🚀 Instalación
 
 </div>
 
----
+```bash
+
+# Clonar el repositorio---
+
+git clone https://github.com/GustavoR1909/AccessFlow_V1.git
 
 ## ✨ Características
 
-### 🎨 Diseño Visual
+# Entrar al directorio
 
-<table>
-  <tr>
+cd AccessFlow_V1### 🎨 Diseño Visual
+
+
+
+# Abrir index.html en tu navegador<table>
+
+```  <tr>
+
     <td>🎯</td>
-    <td><b>Diseño Minimalista</b></td>
+
+O simplemente descarga el ZIP y abre `index.html` en tu navegador.    <td><b>Diseño Minimalista</b></td>
+
     <td>Interfaz limpia y moderna con paleta de colores cuidadosamente seleccionada</td>
-  </tr>
+
+---  </tr>
+
   <tr>
-    <td>🌈</td>
+
+## 💻 Tecnologías    <td>🌈</td>
+
     <td><b>Fondo Degradado</b></td>
-    <td>Gradientes suaves de Indigo a Púrpura con efectos radiales animados</td>
+
+- **HTML5** - Estructura semántica    <td>Gradientes suaves de Indigo a Púrpura con efectos radiales animados</td>
+
+- **CSS3** - Estilos y animaciones personalizadas  </tr>
+
+- **JavaScript (ES6+)** - Lógica e interactividad  <tr>
+
+- **Tailwind CSS** - Framework utility-first    <td>📱</td>
+
+- **Font Awesome** - Iconos vectoriales    <td><b>Responsive Design</b></td>
+
+- **Google Fonts** - Tipografía Poppins    <td>Mobile-first, adaptado perfectamente a todos los dispositivos (móvil, tablet, desktop)</td>
+
   </tr>
-  <tr>
-    <td>📱</td>
-    <td><b>Responsive Design</b></td>
-    <td>Mobile-first, adaptado perfectamente a todos los dispositivos (móvil, tablet, desktop)</td>
-  </tr>
-  <tr>
+
+---  <tr>
+
     <td>✍️</td>
-    <td><b>Tipografía Poppins</b></td>
+
+## 📁 Estructura del Proyecto    <td><b>Tipografía Poppins</b></td>
+
     <td>Fuente limpia y profesional de Google Fonts con múltiples pesos</td>
-  </tr>
-</table>
 
-### 🔄 Animaciones 2D
+```  </tr>
 
-- ✅ **Transición Flip Effect** - Cambio fluido entre formularios de Login y Registro
-- ✅ **Hover Effects** - Transformaciones sutiles en inputs con cambio de color y elevación
-- ✅ **Ripple Effect** - Animación de ondas al hacer clic en botones (inspirado en Material Design)
-- ✅ **Loading Spinner** - Indicador animado durante el procesamiento de formularios
-- ✅ **Slide Animations** - Entradas animadas de izquierda a derecha para inputs
-- ✅ **Fade In/Out** - Transiciones suaves para mensajes de error y modales
-- ✅ **Bounce Effect** - Animaciones rebote en notificaciones de estado
-- ✅ **Shimmer Effect** - Efecto de brillo deslizante en botones principales
+AccessFlow_V1/</table>
 
-### 🎭 Animaciones 3D
+│
 
-- ✅ **Card Flip 3D** - Rotación en el eje Y con perspectiva realista entre Login/Registro
-- ✅ **Logo Rotation** - Rotación 3D continua y sutil del logo con `transform-style: preserve-3d`
-- ✅ **Hover 3D Transform** - Efecto de elevación y rotación en el logo al pasar el cursor
-- ✅ **Perspective Effects** - Uso de `perspective` para profundidad visual en tarjetas
+├── index.html### 🔄 Animaciones 2D
 
-### 🌓 Sistema de Temas
+├── README.md
 
-<table>
+├── LICENSE- ✅ **Transición Flip Effect** - Cambio fluido entre formularios de Login y Registro
+
+│- ✅ **Hover Effects** - Transformaciones sutiles en inputs con cambio de color y elevación
+
+├── assets/- ✅ **Ripple Effect** - Animación de ondas al hacer clic en botones (inspirado en Material Design)
+
+│   ├── css/- ✅ **Loading Spinner** - Indicador animado durante el procesamiento de formularios
+
+│   │   ├── styles.css- ✅ **Slide Animations** - Entradas animadas de izquierda a derecha para inputs
+
+│   │   └── styles-tailwind.css- ✅ **Fade In/Out** - Transiciones suaves para mensajes de error y modales
+
+│   │- ✅ **Bounce Effect** - Animaciones rebote en notificaciones de estado
+
+│   ├── js/- ✅ **Shimmer Effect** - Efecto de brillo deslizante en botones principales
+
+│   │   └── script.js
+
+│   │### 🎭 Animaciones 3D
+
+│   └── images/
+
+│- ✅ **Card Flip 3D** - Rotación en el eje Y con perspectiva realista entre Login/Registro
+
+├── Capturas/- ✅ **Logo Rotation** - Rotación 3D continua y sutil del logo con `transform-style: preserve-3d`
+
+│   └── (screenshots)- ✅ **Hover 3D Transform** - Efecto de elevación y rotación en el logo al pasar el cursor
+
+│- ✅ **Perspective Effects** - Uso de `perspective` para profundidad visual en tarjetas
+
+└── docs/
+
+```### 🌓 Sistema de Temas
+
+
+
+---<table>
+
   <tr>
-    <td>🌞</td>
+
+## 👨‍💻 Autor    <td>🌞</td>
+
     <td><b>Tema Claro</b></td>
-    <td>Colores suaves con fondo blanco y tonos pastel</td>
-  </tr>
-  <tr>
-    <td>🌙</td>
-    <td><b>Tema Oscuro</b></td>
-    <td>Fondo oscuro con colores vibrantes y alto contraste</td>
-  </tr>
-  <tr>
-    <td>💾</td>
-    <td><b>Persistencia</b></td>
-    <td>Preferencia guardada en localStorage automáticamente</td>
-  </tr>
-  <tr>
-    <td>🔄</td>
-    <td><b>Toggle Animado</b></td>
-    <td>Botón flotante con animación de rotación y cambio de icono</td>
-  </tr>
-</table>
 
----
+**Gustavo Adolfo Alarcón Asencio**    <td>Colores suaves con fondo blanco y tonos pastel</td>
+
+  </tr>
+
+[![GitHub](https://img.shields.io/badge/GitHub-GustavoR1909-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoR1909)  <tr>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gustavo_Alarcón-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-adolfo-alarcon-asencio)    <td>🌙</td>
+
+    <td><b>Tema Oscuro</b></td>
+
+---    <td>Fondo oscuro con colores vibrantes y alto contraste</td>
+
+  </tr>
+
+## 📄 Licencia  <tr>
+
+    <td>💾</td>
+
+Este proyecto está bajo la Licencia MIT - libre para uso personal y comercial.    <td><b>Persistencia</b></td>
+
+    <td>Preferencia guardada en localStorage automáticamente</td>
+
+---  </tr>
+
+  <tr>
+
+<div align="center">    <td>🔄</td>
+
+    <td><b>Toggle Animado</b></td>
+
+**Hecho con ❤️ usando HTML, CSS, JavaScript y Tailwind CSS**    <td>Botón flotante con animación de rotación y cambio de icono</td>
+
+  </tr>
+
+⭐ Si te gustó este proyecto, dale una estrella</table>
+
+
+
+</div>---
+
 
 ## 🎯 Funcionalidades
 
